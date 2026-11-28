@@ -4,7 +4,9 @@ Minecraft **1.8.9 Forge** 客户端模组。本项目基于 [abusez/OpenB4](http
 
 ## 下载与安装
 
-从 [最新版本](https://github.com/zyq2012zyq/OpenB4-UI-ScriptFix/releases/latest) 下载 `RavenB4.jar`，放入 **Minecraft 1.8.9 Forge** 实例的 `mods` 文件夹。移走旧版 B4 JAR，避免同一模组加载两次。启动游戏后，通过客户端原有的 GUI 按键打开 B4。
+从 [Raven B4 版本](https://github.com/zyq2012zyq/OpenB4-UI-ScriptFix/releases/tag/build-1) 下载 `RavenB4.jar`，放入 **Minecraft 1.8.9 Forge** 实例的 `mods` 文件夹。移走旧版 B4 JAR，避免同一模组加载两次。启动游戏后，通过客户端原有的 GUI 按键打开 B4。
+
+如只需要隐藏本机显示的玩家名称，可使用 [独立 Name Hider 模组](NameHiderStandalone/README.md)。将 `B4-NameHider-1.0.0.jar` 放入同一版本 Forge 实例的 `mods` 文件夹，在聊天框输入 `.cname 名字` 即可；不需要安装 Raven B4。
 
 ## 使用
 

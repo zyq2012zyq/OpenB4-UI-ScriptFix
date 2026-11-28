@@ -1,5 +1,11 @@
 # 更新记录
 
+## 2026-11-28 — 独立 Name Hider 模组
+
+- 从 B4 提取 Name Hider 的文字替换功能，提供独立的 Minecraft 1.8.9 Forge JAR。
+- 在游戏聊天框直接使用 `.cname 名字`，支持中文、空格及 `&` 颜色代码，不依赖 B4 的聊天命令开关。
+- 名称自动保存到 `config/b4namehider.properties`，重新启动后继续生效。
+
 ## 2026-10-24 — 改为手动发布
 
 - 移除定时发布检查、提交后自动推送以及 GitHub Actions 自动构建发布。
